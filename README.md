@@ -26,8 +26,3 @@ Then open:
 - `http://127.0.0.1:5000/login`
 - `http://127.0.0.1:5000/all-inputs`
 - `http://127.0.0.1:5000/submissions`
-
-## Notes for Selenium class
-- The login form includes text, email, password, select, checkbox, textarea, and captcha.
-- The all-inputs page includes common HTML input types in one form.
-- File upload is included for interaction practice, but file content is not stored in this basic version.
